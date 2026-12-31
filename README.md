@@ -11,7 +11,7 @@ Unraid Community Applications templates from CraZyP Industries.
 
 The container runs as user and group 99:100. The shared folder must already exist, and that user and group need access to it. To use another user and group, edit `--user=99:100` in Extra Parameters.
 
-See the [ResFork install guide](https://github.com/CraZyP-industries/resfork/blob/v0.8.0/docs/install.md) for details. Report problems in [ResFork issues](https://github.com/CraZyP-industries/resfork/issues).
+See the [ResFork install guide](https://github.com/CraZyP-industries/resfork/blob/v0.8.1/docs/install.md) for details. Report problems in [ResFork issues](https://github.com/CraZyP-industries/resfork/issues).
 
 ## License
 
