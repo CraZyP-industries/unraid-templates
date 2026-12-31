@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>ResFork</Name>
+  <Repository>ghcr.io/crazyp-industries/resfork:0.7.0@sha256:0ea744f9022082e6dc30cf4e1ebe78af3b65c11c4d3578999b0af57b2e2cfd61</Repository>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/CraZyP-industries/resfork/issues</Support>
+  <Project>https://github.com/CraZyP-industries/resfork</Project>
+  <ReadMe>https://github.com/CraZyP-industries/resfork/blob/v0.7.0/docs/install.md</ReadMe>
+  <License>MIT</License>
+  <Overview>ResFork manages classic Mac OS files, resource forks, and Type/Creator codes. It starts read-only and does not unpack files automatically.</Overview>
+  <Category>Tools:Utilities</Category>
+  <Icon>https://raw.githubusercontent.com/CraZyP-industries/unraid-templates/main/icon.png</Icon>
+  <ExtraSearchTerms>classic macintosh resource fork netatalk macbinary binhex</ExtraSearchTerms>
+  <WebUI>http://[IP]:[PORT:8480]</WebUI>
+  <ExtraParams>--user=99:100 --read-only --tmpfs /tmp:rw,nosuid,nodev,size=1g,mode=1777 --cap-drop=ALL --security-opt=no-new-privileges</ExtraParams>
+  <PostArgs>serve --listen 0.0.0.0:8480 --root /data --backend xattr --no-mdns --read-only</PostArgs>
+  <Config Name="WebUI Port" Target="8480" Default="8480" Mode="tcp" Description="Port for the ResFork web interface." Type="Port" Display="always" Required="true" Mask="false" />
+  <Config Name="Classic Mac Share" Target="/data" Default="" Mode="ro" Description="Existing shared folder containing classic Mac files. Create it first and grant access to user 99 and group 100." Type="Path" Display="always" Required="true" Mask="false" />
+  <Config Name="Access Token" Target="RESFORK_AUTH_TOKEN" Default="" Mode="" Description="Required long random token that protects access to ResFork." Type="Variable" Display="always" Required="true" Mask="true" />
+</Container>
