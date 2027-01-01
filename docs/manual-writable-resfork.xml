@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Container version="2">
   <Name>ResFork-writable</Name>
-  <Repository>ghcr.io/crazyp-industries/resfork:0.8.1@sha256:52588aeb1d61ba3e72775978372585efad4a485ef5aa146da03b9e7533a749a5</Repository>
+  <Repository>ghcr.io/crazyp-industries/resfork:0.9.0@sha256:793e08cc4d93b55e7e015001977158a261c816f73497da6ee5fba6a67a8df174</Repository>
   <Network>bridge</Network>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
   <Support>https://github.com/CraZyP-industries/resfork/issues</Support>
   <Project>https://github.com/CraZyP-industries/resfork</Project>
-  <ReadMe>https://github.com/CraZyP-industries/resfork/blob/v0.8.1/docs/install.md</ReadMe>
+  <ReadMe>https://github.com/CraZyP-industries/resfork/blob/v0.9.0/docs/install.md</ReadMe>
   <License>MIT</License>
   <Overview>ResFork manages classic Mac OS files, resource forks, and Type/Creator codes. This variant allows manual changes. Automatic unpacking is still off.</Overview>
   <Category>Tools:Utilities</Category>
